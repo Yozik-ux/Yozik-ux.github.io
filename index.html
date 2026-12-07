@@ -3,9 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Артем Горкуша</title>
+<title>Artem CV</title>
 <meta name="claude:search" content="Особистий сайт-портфоліо розробника в чорно-білому стилі. Містить головний екран із фото, блок про себе, таймлайн досвіду, стек технологій, картки проєктів, форму контакту і простий чат-помічник. Схожий на односторінкове резюме або developer portfolio.">
 <meta name="description" content="Артем Горкуша - Automation / Backend Engineer. Python, AI-інтеграції, n8n, DevOps. Тернопіль.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0d0d0d">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/devicon@2.15.1/devicon.min.css">
@@ -44,7 +47,7 @@ h2{font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.02em;margi
 #load i::after{content:"";display:block;height:100%;width:40%;background:var(--ink);animation:ld 1s ease-in-out infinite}
 @keyframes ld{from{transform:translateX(-100%)}to{transform:translateX(260%)}}
 nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:50;width:min(1000px,calc(100% - 24px));display:flex;align-items:center;gap:16px;padding:10px 14px 10px 22px;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:999px;box-shadow:0 8px 30px rgba(0,0,0,.06)}
-nav .logo{font-weight:800;text-decoration:none;font-size:17px}
+nav .logo{font-weight:800;text-decoration:none;font-size:17px;display:flex;align-items:center;gap:8px}nav .logo img{border-radius:7px}
 nav .links{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
 nav .links a{font-size:14px;text-decoration:none;color:var(--mut);padding:8px 12px;border-radius:999px}
 nav .links a:hover,nav .links a.on{color:var(--ink);font-weight:600}
@@ -53,7 +56,7 @@ nav .links a:hover,nav .links a.on{color:var(--ink);font-weight:600}
 </style>
 <div id="load"><div><b>Артем Горкуша</b><small>ПОРТФОЛІО</small><i></i></div></div>
 <nav>
-  <a class="logo" href="#home">ARTEM.</a>
+  <a class="logo" href="#home"><img src="favicon.svg" alt="" width="26" height="26">ARTEM.</a>
   <div class="links">
     <a href="#home" class="on">Головна</a><a href="#about">Про мене</a><a href="#exp">Досвід</a><a href="#projects">Проєкти</a><a href="#contact">Контакти</a>
   </div>
