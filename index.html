@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="uk">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Artem CV</title>
-<meta name="claude:search" content="Особистий сайт-портфоліо розробника в чорно-білому стилі. Містить головний екран із фото, блок про себе, таймлайн досвіду, стек технологій, картки проєктів, форму контакту і простий чат-помічник. Схожий на односторінкове резюме або developer portfolio.">
-<meta name="description" content="Артем Горкуша - Automation / Backend Engineer. Python, AI-інтеграції, n8n, DevOps. Тернопіль.">
+<meta name="claude:search" content="Особистий сайт-портфоліо розробника в чорно-білому стилі, англійською з перемикачем на українську. Містить головний екран із фото, блок про себе, таймлайн досвіду, стек технологій, картки проєктів, форму контакту і простий чат-помічник. Схожий на односторінкове резюме або developer portfolio.">
+<meta name="description" content="Artem Horkusha - Automation / Backend Engineer. Python, C++, AI integrations, n8n, DevOps. Ternopil, Ukraine.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#0d0d0d">
@@ -51,15 +51,17 @@ nav .logo{font-weight:800;text-decoration:none;font-size:17px;display:flex;align
 nav .links{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
 nav .links a{font-size:14px;text-decoration:none;color:var(--mut);padding:8px 12px;border-radius:999px}
 nav .links a:hover,nav .links a.on{color:var(--ink);font-weight:600}
+#lang{height:40px;min-width:44px;padding:0 10px;border-radius:999px;border:1px solid var(--line);background:var(--soft);color:var(--ink);font:700 13px Poppins,sans-serif;cursor:pointer}
 #theme{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--soft);color:var(--ink);cursor:pointer;display:grid;place-items:center}
-@media(max-width:720px){nav .logo{display:none}nav{padding:6px 6px 6px 10px;gap:8px}nav .links{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:0;flex:1}nav .links::-webkit-scrollbar{display:none}nav .links a{padding:8px 9px;font-size:13px;white-space:nowrap}}
+@media(max-width:720px){nav .logo{display:none}nav{padding:6px 6px 6px 10px;gap:8px}nav .links{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:0;flex:1}nav .links::-webkit-scrollbar{display:none}nav .links a{padding:8px 6px;font-size:12.5px;white-space:nowrap}nav .links a[href="#home"]{display:none}}
 </style>
-<div id="load"><div><b>Артем Горкуша</b><small>ПОРТФОЛІО</small><i></i></div></div>
+<div id="load"><div><b data-uk="Артем Горкуша">Artem Horkusha</b><small data-uk="ПОРТФОЛІО">PORTFOLIO</small><i></i></div></div>
 <nav>
   <a class="logo" href="#home"><img src="favicon.svg" alt="" width="26" height="26">ARTEM.</a>
   <div class="links">
-    <a href="#home" class="on">Головна</a><a href="#about">Про мене</a><a href="#exp">Досвід</a><a href="#projects">Проєкти</a><a href="#contact">Контакти</a>
+    <a href="#home" class="on" data-uk="Головна">Home</a><a href="#about" data-uk="Про мене">About</a><a href="#exp" data-uk="Досвід">Experience</a><a href="#projects" data-uk="Проєкти">Projects</a><a href="#contact" data-uk="Контакти">Contact</a>
   </div>
+  <button id="lang" aria-label="Switch language">UA</button>
   <button id="theme" aria-label="Змінити тему"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
 </nav>
 
@@ -90,12 +92,12 @@ nav .links a:hover,nav .links a.on{color:var(--ink);font-weight:600}
 <section class="band" id="home" style="padding-top:0">
   <div class="hero">
     <div>
-      <h1>Привіт, я <span>Артем</span></h1>
+      <h1 data-uk="Привіт, я &lt;span&gt;Артем&lt;/span&gt;">Hi, I'm <span>Artem</span></h1>
       <div class="role" id="role">Automation Engineer</div>
-      <p>Будую внутрішні платформи, AI-інтеграції та автоматизації, які забирають рутину в людей. Python, API державних реєстрів, LLM і n8n у реальному бізнесі.</p>
+      <p data-uk="Будую внутрішні платформи, AI-інтеграції та автоматизації, які забирають рутину в людей. Python, API державних реєстрів, LLM і n8n у реальному бізнесі.">I build internal platforms, AI integrations and automations that take routine work off people's hands. Python, government registry APIs, LLMs and n8n in real business.</p>
       <div class="cta">
-        <a class="btn dark" href="#projects">Дивитися роботи <span aria-hidden="true">→</span></a>
-        <a class="btn ghost" href="cv.pdf" download>Завантажити CV <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg></a>
+        <a class="btn dark" href="#projects"><span data-uk="Дивитися роботи">View my work</span> <span aria-hidden="true">→</span></a>
+        <a class="btn ghost" href="cv.pdf" download><span data-uk="Завантажити CV">Download CV</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg></a>
       </div>
       <div class="connect">CONNECT</div>
       <div class="soc">
@@ -107,8 +109,8 @@ nav .links a:hover,nav .links a.on{color:var(--ink);font-weight:600}
     <div class="pic">
       <!-- ФОТО 1: images/hero.jpg (квадратне, обличчя по центру) -->
       <div class="circle"><img src="images/hero.jpg" alt="Артем Горкуша" data-ph="АГ"></div>
-      <div class="badges"><div class="badge b1"><em>Py</em>Python і C++ - основні мови</div>
-      <div class="badge b2"><em>AI</em>LLM та n8n-автоматизація</div>
+      <div class="badges"><div class="badge b1"><em>Py</em><span data-uk="Python і C++ - основні мови">Python &amp; C++ are my main languages</span></div>
+      <div class="badge b2"><em>AI</em><span data-uk="LLM та n8n-автоматизація">LLM &amp; n8n automation</span></div>
       <div class="badge b3"><em>&lt;/&gt;</em>Backend + DevOps</div></div>
     </div>
   </div>
@@ -137,25 +139,25 @@ nav .links a:hover,nav .links a.on{color:var(--ink);font-weight:600}
 </style>
 <section class="band" id="about">
   <div class="wrap">
-    <span class="kick">ЗНАЙОМСТВО</span>
-    <h2>Про мене</h2>
+    <span class="kick" data-uk="ЗНАЙОМСТВО">GET TO KNOW ME</span>
+    <h2 data-uk="Про мене">About me</h2>
     <div class="about">
       <!-- ФОТО 2: images/about.jpg (вертикальне 4:5) -->
       <div class="aph"><img src="images/about.jpg" alt="Артем за роботою" data-ph="АГ"></div>
       <div>
         <div class="two">
-          <div><h3>Хто я</h3><p>Студент ЗУНУ спеціальності «Комп'ютерна інженерія», який уже працює в продакшні: будую платформу для диспетчерів логістичної компанії, роблю AI-застосунки та проводжу аудити безпеки мереж.</p></div>
-          <div><h3>Як я працюю</h3><p>Починаю з реальної рутини людей, а не з технології. Автоматизую те, що забирає найбільше часу, підключаю API та LLM і доводжу до робочого інструмента, яким користуються щодня.</p></div>
+          <div><h3 data-uk="Хто я">Who I am</h3><p data-uk="Студент ЗУНУ спеціальності «Комп&#x27;ютерна інженерія», який уже працює в продакшні: будую платформу для диспетчерів логістичної компанії, роблю AI-застосунки та проводжу аудити безпеки мереж.">A Computer Engineering student at West Ukrainian National University who already ships to production: I build a dispatcher platform for a logistics company, create AI apps and run network security audits.</p></div>
+          <div><h3 data-uk="Як я працюю">How I work</h3><p data-uk="Починаю з реальної рутини людей, а не з технології. Автоматизую те, що забирає найбільше часу, підключаю API та LLM і доводжу до робочого інструмента, яким користуються щодня.">I start from people's real routine, not from the technology. I automate what takes the most time, connect APIs and LLMs, and finish with a working tool people use every day.</p></div>
         </div>
         <div class="det">
-          <h3>Особисті дані</h3>
+          <h3 data-uk="Особисті дані">Personal details</h3>
           <div class="dl">
-            <div><small>ІМ'Я</small><b>Горкуша Артем Андрійович</b></div>
-            <div><small>МІСТО</small><b>Тернопіль, Україна</b></div>
+            <div><small data-uk="ІМ&#x27;Я">NAME</small><b data-uk="Горкуша Артем Андрійович">Artem Horkusha</b></div>
+            <div><small data-uk="МІСТО">CITY</small><b data-uk="Тернопіль, Україна">Ternopil, Ukraine</b></div>
             <div><small>EMAIL</small><b>gorkusaartem700@gmail.com</b></div>
-            <div><small>ОСВІТА</small><b>ЗУНУ, ФКІТ</b></div>
-            <div><small>МОВИ</small><b>Українська, англійська (A2-B1)</b></div>
-            <div><small>ЗАРАЗ</small><b>DevOps & AI Automation, ПП Патмос</b></div>
+            <div><small data-uk="ОСВІТА">EDUCATION</small><b data-uk="ЗУНУ, ФКІТ">WUNU, Faculty of Computer Information Technologies</b></div>
+            <div><small data-uk="МОВИ">LANGUAGES</small><b data-uk="Українська, англійська (A2-B1)">Ukrainian (native), English (A2-B1)</b></div>
+            <div><small data-uk="ЗАРАЗ">NOW</small><b data-uk="DevOps &amp; AI Automation, ПП Патмос">DevOps & AI Automation, PP Patmos</b></div>
             <!-- Телефон: додай сюди <div><small>ТЕЛЕФОН</small><b>+380 ...</b></div> -->
           </div>
         </div>
@@ -181,8 +183,8 @@ nav .links a:hover,nav .links a.on{color:var(--ink);font-weight:600}
 </style>
 <section class="band" id="exp" style="background:var(--soft)">
   <div class="wrap">
-    <span class="kick">КАР'ЄРНИЙ ШЛЯХ</span>
-    <h2>Досвід роботи</h2>
+    <span class="kick" data-uk="КАР&#x27;ЄРНИЙ ШЛЯХ">CAREER PATH</span>
+    <h2 data-uk="Досвід роботи">Work experience</h2>
     <div class="tl" id="tl"></div>
   </div>
 </section>
@@ -200,8 +202,8 @@ nav .links a:hover,nav .links a.on{color:var(--ink);font-weight:600}
 </style>
 <section class="band" id="stack">
   <div class="wrap">
-    <span class="kick">ІНСТРУМЕНТИ</span>
-    <h2>Мій стек</h2>
+    <span class="kick" data-uk="ІНСТРУМЕНТИ">TOOLS</span>
+    <h2 data-uk="Мій стек">My stack</h2>
     <div class="groups" id="groups"></div>
   </div>
 </section>
@@ -220,8 +222,8 @@ nav .links a:hover,nav .links a.on{color:var(--ink);font-weight:600}
 </style>
 <section class="band" id="grow">
   <div class="wrap">
-    <span class="kick">ДОДАТКОВІ НАПРЯМИ</span>
-    <h2>Також розвиваюсь у</h2>
+    <span class="kick" data-uk="ДОДАТКОВІ НАПРЯМИ">BEYOND THE CORE</span>
+    <h2 data-uk="Також розвиваюсь у">I'm also growing in</h2>
     <div class="grow">
       <article class="gc">
         <div class="art" aria-hidden="true"><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="3">
@@ -229,7 +231,7 @@ nav .links a:hover,nav .links a.on{color:var(--ink);font-weight:600}
           <path d="M100 100 L170 60" stroke-width="4"/><path d="M100 16v168M16 100h168" opacity=".2"/>
           <circle cx="146" cy="76" r="6" fill="currentColor"/><circle cx="62" cy="128" r="5" fill="currentColor" opacity=".6"/><circle cx="128" cy="150" r="4" fill="currentColor" opacity=".4"/>
           <path d="M84 92a22 22 0 0 1 32 0M90 99a12 12 0 0 1 20 0" stroke-linecap="round"/><circle cx="100" cy="106" r="3.5" fill="currentColor"/></svg></div>
-        <div class="tx"><span class="lv">Практичний досвід</span><h3>Безпека мереж і OSINT</h3><p>Аудити Wi-Fi і локальних мереж для невеликих клієнтів. Добре орієнтуюся в OSINT: знаю більшість популярних інструментів і методик пошуку у відкритих джерелах. На практиці це видно в Dispatch Console, де перевірка перевізника - це OSINT по компанії через Lardi-Trans і державні реєстри.</p><div class="tags"><span class="tag">OSINT</span><span class="tag">Wi-Fi audit</span><span class="tag">Network pentest</span><span class="tag">Linux</span></div></div>
+        <div class="tx"><span class="lv" data-uk="Практичний досвід">Hands-on experience</span><h3 data-uk="Безпека мереж і OSINT">Network security &amp; OSINT</h3><p data-uk="Аудити Wi-Fi і локальних мереж для невеликих клієнтів. Добре орієнтуюся в OSINT: знаю більшість популярних інструментів і методик пошуку у відкритих джерелах. На практиці це видно в Dispatch Console, де перевірка перевізника - це OSINT по компанії через Lardi-Trans і державні реєстри.">Wi-Fi and local network audits for small clients. I know my way around OSINT: most of the popular tools and open-source research methods. You can see it in Dispatch Console, where checking a carrier is company OSINT through Lardi-Trans and government registries.</p><div class="tags"><span class="tag">OSINT</span><span class="tag">Wi-Fi audit</span><span class="tag">Network pentest</span><span class="tag">Linux</span></div></div>
       </article>
       <article class="gc">
         <div class="art" aria-hidden="true"><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="3">
@@ -237,7 +239,7 @@ nav .links a:hover,nav .links a.on{color:var(--ink);font-weight:600}
           <path d="M78 62V40M100 62V30M122 62V40M78 138v22M100 138v32M122 138v22M62 78H40M62 100H30M62 122H40M138 78h22M138 100h32M138 122h22" stroke-linecap="round"/>
           <circle cx="78" cy="40" r="4" fill="currentColor"/><circle cx="100" cy="30" r="4" fill="currentColor"/><circle cx="122" cy="40" r="4" fill="currentColor"/><circle cx="78" cy="160" r="4" fill="currentColor"/><circle cx="100" cy="170" r="4" fill="currentColor"/><circle cx="122" cy="160" r="4" fill="currentColor"/>
           <circle cx="40" cy="78" r="4" fill="currentColor"/><circle cx="30" cy="100" r="4" fill="currentColor"/><circle cx="40" cy="122" r="4" fill="currentColor"/><circle cx="160" cy="78" r="4" fill="currentColor"/><circle cx="170" cy="100" r="4" fill="currentColor"/><circle cx="160" cy="122" r="4" fill="currentColor"/></svg></div>
-        <div class="tx"><span class="lv">Початковий рівень, активно вчуся</span><h3>Embedded і MilTech</h3><p>Пишу на C++ (модуль захоплення звуку через PortAudio в OmniScribe) і розбираюся з мікроконтролерами та роботою із залізом. Окремо цікавлюся MilTech: дронами, зв'язком і сенсорами. Хочу, щоб мої навички працювали на оборону країни.</p><div class="tags"><span class="tag">C++</span><span class="tag">PortAudio</span><span class="tag">Мікроконтролери</span><span class="tag">MilTech</span></div></div>
+        <div class="tx"><span class="lv" data-uk="Початковий рівень, активно вчуся">Entry level, learning fast</span><h3 data-uk="Embedded і MilTech">Embedded &amp; MilTech</h3><p data-uk="Пишу на C++ (модуль захоплення звуку через PortAudio в OmniScribe) і розбираюся з мікроконтролерами та роботою із залізом. Окремо цікавлюся MilTech: дронами, зв&#x27;язком і сенсорами. Хочу, щоб мої навички працювали на оборону країни.">I write C++ (the PortAudio audio capture module in OmniScribe) and I'm learning microcontrollers and hardware. I'm also into MilTech: drones, communications and sensors. I want my skills to work for my country's defense.</p><div class="tags"><span class="tag">C++</span><span class="tag">PortAudio</span><span class="tag" data-uk="Мікроконтролери">Microcontrollers</span><span class="tag">MilTech</span></div></div>
       </article>
     </div>
   </div>
@@ -255,14 +257,14 @@ nav .links a:hover,nav .links a.on{color:var(--ink);font-weight:600}
 </style>
 <section class="band vals" id="values">
   <div class="wrap">
-    <span class="kick">ПЕРЕКОНАННЯ</span>
-    <h2>За що я стою</h2>
-    <p class="lead">Незалежній Україні потрібні не лише ті, хто тримає фронт, а й інженери, які будують своє: системи, продукти й технології, що працюють на перемогу.</p>
+    <span class="kick" data-uk="ПЕРЕКОНАННЯ">BELIEFS</span>
+    <h2 data-uk="За що я стою">What I stand for</h2>
+    <p class="lead" data-uk="Незалежній Україні потрібні не лише ті, хто тримає фронт, а й інженери, які будують своє: системи, продукти й технології, що працюють на перемогу.">An independent Ukraine needs not only those who hold the front line, but also engineers who build our own systems, products and technology that work for victory.</p>
     <div class="vl">
-      <div><b>Код в Україні і для України</b><p>Будую продукти тут, для українського бізнесу й людей. Таланти, податки та ідеї мають працювати на свою країну.</p></div>
-      <div><b>Технології - теж фронт</b><p>Логістика, зв'язок, автоматизація, MilTech. Інженер у тилу або посилює оборону, або марнує час. Я обираю перше.</p></div>
-      <div><b>Українська за замовчуванням</b><p>Мої інтерфейси, документація й продукти насамперед українською. Мова - це теж інфраструктура держави.</p></div>
-      <div><b>Пам'ять і вдячність</b><p>Пам'ятаю, якою ціною захисники дають нам змогу працювати. Тому моя робота має бути вартою цієї ціни.</p></div>
+      <div><b data-uk="Код в Україні і для України">Code in Ukraine, for Ukraine</b><p data-uk="Будую продукти тут, для українського бізнесу й людей. Таланти, податки та ідеї мають працювати на свою країну.">I build products here, for Ukrainian businesses and people. Talent, taxes and ideas should work for your own country.</p></div>
+      <div><b data-uk="Технології - теж фронт">Technology is a front line too</b><p data-uk="Логістика, зв&#x27;язок, автоматизація, MilTech. Інженер у тилу або посилює оборону, або марнує час. Я обираю перше.">Logistics, communications, automation, MilTech. An engineer behind the lines either strengthens defense or wastes time. I choose the first.</p></div>
+      <div><b data-uk="Українська за замовчуванням">Ukrainian first</b><p data-uk="Мої інтерфейси, документація й продукти насамперед українською. Мова - це теж інфраструктура держави.">My interfaces, docs and products come in Ukrainian first. Language is national infrastructure too.</p></div>
+      <div><b data-uk="Пам&#x27;ять і вдячність">Memory and gratitude</b><p data-uk="Пам&#x27;ятаю, якою ціною захисники дають нам змогу працювати. Тому моя робота має бути вартою цієї ціни.">I remember the price defenders pay so that we can work. So my work has to be worth that price.</p></div>
     </div>
   </div>
 </section>
@@ -279,8 +281,8 @@ nav .links a:hover,nav .links a.on{color:var(--ink);font-weight:600}
 </style>
 <section class="band" id="code" style="background:var(--soft)">
   <div class="wrap">
-    <span class="kick">З РЕПОЗИТОРІЇВ</span>
-    <h2>Трохи справжнього коду</h2>
+    <span class="kick" data-uk="З РЕПОЗИТОРІЇВ">FROM MY REPOS</span>
+    <h2 data-uk="Трохи справжнього коду">Some real code</h2>
     <div class="code">
       <div class="ctabs" id="ctabs"></div>
       <pre id="cpre"></pre>
@@ -304,10 +306,10 @@ nav .links a:hover,nav .links a.on{color:var(--ink);font-weight:600}
 </style>
 <section class="band" id="projects" style="background:var(--soft)">
   <div class="wrap">
-    <span class="kick">ПОРТФОЛІО</span>
-    <h2>Вибрані роботи</h2>
+    <span class="kick" data-uk="ПОРТФОЛІО">PORTFOLIO</span>
+    <h2 data-uk="Вибрані роботи">Selected work</h2>
     <div class="pj" id="pj"></div>
-    <div style="text-align:center;margin-top:34px"><a class="btn ghost" href="https://github.com/Yozik-ux">Усі репозиторії на GitHub ↗</a></div>
+    <div style="text-align:center;margin-top:34px"><a class="btn ghost" href="https://github.com/Yozik-ux" data-uk="Усі репозиторії на GitHub ↗">All repositories on GitHub ↗</a></div>
   </div>
 </section>
 
@@ -322,7 +324,7 @@ nav .links a:hover,nav .links a.on{color:var(--ink);font-weight:600}
 </style>
 <section class="off" aria-label="Поза роботою">
   <img src="images/mountains.jpg" alt="Артем у Карпатах" data-ph=" ">
-  <div class="t"><h2>Поза кодом</h2><p>Коли ноутбук закритий, я в горах. Карпатські маршрути вчать того ж, що й продакшн: думати наперед, тримати темп і не здаватися на підйомі.</p></div>
+  <div class="t"><h2 data-uk="Поза кодом">Off the clock</h2><p data-uk="Коли ноутбук закритий, я в горах. Карпатські маршрути вчать того ж, що й продакшн: думати наперед, тримати темп і не здаватися на підйомі.">When the laptop is closed, I'm in the mountains. Carpathian trails teach the same things as production: plan ahead, keep the pace and don't give up on the climb.</p></div>
 </section>
 
 <style>
@@ -343,8 +345,8 @@ footer{border-top:1px solid var(--line);padding:26px max(5vw,16px);display:flex;
 </style>
 <section class="band" id="contact">
   <div class="wrap">
-    <span class="kick">НА ЗВ'ЯЗКУ</span>
-    <h2>Контакти</h2>
+    <span class="kick" data-uk="НА ЗВ&#x27;ЯЗКУ">GET IN TOUCH</span>
+    <h2 data-uk="Контакти">Contact</h2>
     <div class="ct">
       <div class="ci">
         <a href="mailto:gorkusaartem700@gmail.com"><em>@</em><span><small>Email</small><b>gorkusaartem700@gmail.com</b></span></a>
@@ -352,17 +354,17 @@ footer{border-top:1px solid var(--line);padding:26px max(5vw,16px);display:flex;
         <a href="https://github.com/Yozik-ux"><em>&lt;/&gt;</em><span><small>GitHub</small><b>Yozik-ux</b></span></a>
       </div>
       <form id="form">
-        <h3>Напишіть мені напряму</h3>
-        <label for="fn">ІМ'Я</label><input id="fn" required placeholder="Ваше ім'я">
+        <h3 data-uk="Напишіть мені напряму">Message me directly</h3>
+        <label for="fn" data-uk="ІМ&#x27;Я">NAME</label><input id="fn" required placeholder="Your name" data-uk-ph="Ваше ім'я">
         <label for="fe">EMAIL</label><input id="fe" type="email" required placeholder="you@example.com">
-        <label for="fm">ПОВІДОМЛЕННЯ</label><textarea id="fm" required placeholder="Про що хочете поговорити?"></textarea>
-        <button class="btn dark" type="submit">НАДІСЛАТИ</button>
+        <label for="fm" data-uk="ПОВІДОМЛЕННЯ">MESSAGE</label><textarea id="fm" required placeholder="What would you like to talk about?" data-uk-ph="Про що хочете поговорити?"></textarea>
+        <button class="btn dark" type="submit" data-uk="НАДІСЛАТИ">SEND</button>
         <div id="fmsg" aria-live="polite"></div>
       </form>
     </div>
   </div>
 </section>
-<footer><span>© 2026 Артем Горкуша</span><span>Тернопіль · Python · AI · Automation</span></footer>
+<footer><span data-uk="© 2026 Артем Горкуша">© 2026 Artem Horkusha</span><span data-uk="Тернопіль · Python · AI · Automation">Ternopil · Python · AI · Automation</span></footer>
 
 <style>
 #fab{position:fixed;right:18px;bottom:18px;z-index:60;width:56px;height:56px;border-radius:50%;background:var(--ink);color:var(--inv);border:0;cursor:pointer;display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.25)}
@@ -384,67 +386,54 @@ footer{border-top:1px solid var(--line);padding:26px max(5vw,16px);display:flex;
 </style>
 <button id="fab" aria-label="Відкрити чат-помічника"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></button>
 <div id="chat" role="dialog" aria-label="Помічник Артема">
-  <div class="ch"><em>AI</em><div><b>Помічник Артема</b><small>● онлайн</small></div><button id="cx" aria-label="Закрити">✕</button></div>
+  <div class="ch"><em>AI</em><div><b data-uk="Помічник Артема">Artem's assistant</b><small data-uk="● онлайн">● online</small></div><button id="cx" aria-label="Закрити">✕</button></div>
   <div id="msgs"></div>
   <div class="qs" id="qs"></div>
-  <form class="ci2" id="cf" style="border:0;border-top:1px solid var(--line);border-radius:0;padding:12px;box-shadow:none;background:transparent"><input id="cin" placeholder="Запитайте щось..." aria-label="Повідомлення"><button aria-label="Надіслати">➤</button></form>
+  <form class="ci2" id="cf" style="border:0;border-top:1px solid var(--line);border-radius:0;padding:12px;box-shadow:none;background:transparent"><input id="cin" placeholder="Ask something..." data-uk-ph="Запитайте щось..." aria-label="Повідомлення"><button aria-label="Надіслати">➤</button></form>
 </div>
 
 <script>
 {
 const exp=[
- {d:"ВЕР. 2026 - ДОТЕПЕР",t:"DevOps & AI Automation Specialist",co:"ПП ПАТМОС · ЛОГІСТИКА",li:["Спроєктував і розгорнув Dispatch Console: тендери з кількох майданчиків, фільтри, статистика цін, окремі кабінети диспетчерів.","Автоматизував перевірку перевізників за ЄДРПОУ або телефоном: Lardi-Trans, ЄДР, суди, боржники, санкції + AI-підсумок.","Налаштував прийом заявок із Gmail (OAuth) з автоматичним поділом на повні й неповні пакети документів."],tg:["Python","Docker","Gmail API","Lardi-Trans API","LLM","ZeroTier"]},
- {d:"ГРУД. 2025 - ТРАВ. 2026",t:"Back-end Developer",co:"22NMT.PP.UA · ПІДГОТОВКА ДО НМТ",li:["Самостійно реалізував серверну логіку і REST API.","Спроєктував архітектуру бази даних і оптимізував швидкість обробки запитів.","Розв'язував проблеми з хостингом без зриву дедлайнів."],tg:["REST API","Бази даних","Backend"]},
- {d:"СЕРЕДИНА 2025 - ДОТЕПЕР",t:"Founder",co:"OMNISCRIBE · YOUTHQUAKE",li:["Заснував і розробляю OmniScribe - застосунок для живого конспектування лекцій.","З цим проєктом беру участь у Youthquake - національному бізнес-інкубаторі для молоді від Дія.Бізнес і Мінцифри.","Відповідаю за все: продукт, архітектуру, код, бізнес-модель і презентацію."],tg:["Startup","Product","Python","C++"]},
- {d:"2025",t:"Freelance Developer",co:"UPWORK · FREELANCEHUNT",li:["Виконував замовлення клієнтів на Upwork і Freelancehunt.","Будував n8n-автоматизації: збір і збагачення даних через LLM, автопостинг у соцмережі.","Розробляв Telegram-ботів, сайти й бекенд: REST API, бази даних, хостинг."],tg:["n8n","Telegram Bot API","Python","REST API"]},
- {d:"ПРОЄКТНО",t:"Network Security & OSINT",co:"НЕВЕЛИКІ АУДИТИ ДЛЯ КЛІЄНТІВ",li:["Брав участь у кількох аудитах безпеки бездротових і локальних мереж.","Шукаю слабкі місця в налаштуваннях Wi-Fi і доступі до мережі, пояснюю клієнту, що виправити.","Використовую OSINT-інструменти для збору інформації з відкритих джерел."],tg:["OSINT","Wi-Fi audit","Network pentest","Linux"]}
+ {d:{en:"SEP 2026 - PRESENT",uk:"ВЕР. 2026 - ДОТЕПЕР"},t:"DevOps & AI Automation Specialist",co:{en:"PP PATMOS · LOGISTICS",uk:"ПП ПАТМОС · ЛОГІСТИКА"},li:{en:["Designed and deployed Dispatch Console: tenders from several platforms, filters, price statistics, a personal workspace for each dispatcher.","Automated carrier checks by company code or phone: Lardi-Trans, business register, courts, debtors, sanctions + an AI summary.","Set up request intake from Gmail (OAuth) that automatically sorts document packages into complete and incomplete."],uk:["Спроєктував і розгорнув Dispatch Console: тендери з кількох майданчиків, фільтри, статистика цін, окремі кабінети диспетчерів.","Автоматизував перевірку перевізників за ЄДРПОУ або телефоном: Lardi-Trans, ЄДР, суди, боржники, санкції + AI-підсумок.","Налаштував прийом заявок із Gmail (OAuth) з автоматичним поділом на повні й неповні пакети документів."]},tg:["Python","Docker","Gmail API","Lardi-Trans API","LLM","ZeroTier"]},
+ {d:{en:"DEC 2025 - MAY 2026",uk:"ГРУД. 2025 - ТРАВ. 2026"},t:"Back-end Developer",co:{en:"22NMT.PP.UA · EXAM PREP PLATFORM",uk:"22NMT.PP.UA · ПІДГОТОВКА ДО НМТ"},li:{en:["Built the server logic and REST API on my own.","Designed the database architecture and sped up request processing.","Solved hosting issues without missing deadlines."],uk:["Самостійно реалізував серверну логіку і REST API.","Спроєктував архітектуру бази даних і оптимізував швидкість обробки запитів.","Розв'язував проблеми з хостингом без зриву дедлайнів."]},tg:{en:["REST API","Databases","Backend"],uk:["REST API","Бази даних","Backend"]}},
+ {d:{en:"MID 2025 - PRESENT",uk:"СЕРЕДИНА 2025 - ДОТЕПЕР"},t:"Founder",co:"OMNISCRIBE · YOUTHQUAKE",li:{en:["Founded and develop OmniScribe, an app for live note-taking during lectures.","With this project I take part in Youthquake, Ukraine's national youth business incubator by Diia.Business and the Ministry of Digital Transformation.","I own everything: product, architecture, code, business model and pitch."],uk:["Заснував і розробляю OmniScribe - застосунок для живого конспектування лекцій.","З цим проєктом беру участь у Youthquake - національному бізнес-інкубаторі для молоді від Дія.Бізнес і Мінцифри.","Відповідаю за все: продукт, архітектуру, код, бізнес-модель і презентацію."]},tg:["Startup","Product","Python","C++"]},
+ {d:"2025",t:"Freelance Developer",co:"UPWORK · FREELANCEHUNT",li:{en:["Delivered client projects on Upwork and Freelancehunt.","Built n8n automations: data collection and enrichment with LLMs, social media autoposting.","Developed Telegram bots, websites and backends: REST APIs, databases, hosting."],uk:["Виконував замовлення клієнтів на Upwork і Freelancehunt.","Будував n8n-автоматизації: збір і збагачення даних через LLM, автопостинг у соцмережі.","Розробляв Telegram-ботів, сайти й бекенд: REST API, бази даних, хостинг."]},tg:["n8n","Telegram Bot API","Python","REST API"]},
+ {d:{en:"PROJECT-BASED",uk:"ПРОЄКТНО"},t:"Network Security & OSINT",co:{en:"SMALL AUDITS FOR CLIENTS",uk:"НЕВЕЛИКІ АУДИТИ ДЛЯ КЛІЄНТІВ"},li:{en:["Took part in several security audits of wireless and local networks.","Look for weak spots in Wi-Fi settings and network access and explain to the client what to fix.","Use OSINT tools to gather information from open sources."],uk:["Брав участь у кількох аудитах безпеки бездротових і локальних мереж.","Шукаю слабкі місця в налаштуваннях Wi-Fi і доступі до мережі, пояснюю клієнту, що виправити.","Використовую OSINT-інструменти для збору інформації з відкритих джерел."]},tg:["OSINT","Wi-Fi audit","Network pentest","Linux"]}
 ];
 const groups=[
- {h:"Мови та бекенд",p:"Те, на чому пишу логіку, сервери й десктоп.",it:[["devicon-python-plain","Python"],["devicon-cplusplus-plain","C++"],["devicon-javascript-plain","JavaScript"],["devicon-typescript-plain","TypeScript"],["devicon-sqlite-plain","SQLite"],["devicon-qt-original","PySide6 / Qt"]]},
- {h:"AI та автоматизація",p:"Моделі, агенти й пайплайни, що працюють без людини.",it:[["t:n8n","n8n"],["t:AI","Claude API"],["t:GPT","OpenAI"],["t:G","Gemini"],["t:STT","Groq Whisper"],["t:LC","LangChain"]]},
- {h:"DevOps та інструменти",p:"Як я збираю, розгортаю й підтримую.",it:[["devicon-docker-plain","Docker"],["devicon-linux-plain","Linux"],["devicon-githubactions-plain","GitHub Actions"],["devicon-git-plain","Git"],["devicon-bash-plain","Bash"],["devicon-powershell-plain","PowerShell"]]}
+ {h:{en:"Languages & backend",uk:"Мови та бекенд"},p:{en:"What I write logic, servers and desktop apps in.",uk:"Те, на чому пишу логіку, сервери й десктоп."},it:[["devicon-python-plain","Python"],["devicon-cplusplus-plain","C++"],["devicon-javascript-plain","JavaScript"],["devicon-typescript-plain","TypeScript"],["devicon-sqlite-plain","SQLite"],["devicon-qt-original","PySide6 / Qt"]]},
+ {h:{en:"AI & automation",uk:"AI та автоматизація"},p:{en:"Models, agents and pipelines that run without a human.",uk:"Моделі, агенти й пайплайни, що працюють без людини."},it:[["t:n8n","n8n"],["t:AI","Claude API"],["t:GPT","OpenAI"],["t:G","Gemini"],["t:STT","Groq Whisper"],["t:LC","LangChain"]]},
+ {h:{en:"DevOps & tooling",uk:"DevOps та інструменти"},p:{en:"How I build, deploy and maintain.",uk:"Як я збираю, розгортаю й підтримую."},it:[["devicon-docker-plain","Docker"],["devicon-linux-plain","Linux"],["devicon-githubactions-plain","GitHub Actions"],["devicon-git-plain","Git"],["devicon-bash-plain","Bash"],["devicon-powershell-plain","PowerShell"]]}
 ];
 const projects=[
- {n:"OmniScribe",img:"omniscribe",p:"Мій стартап, з яким я беру участь у національному бізнес-інкубаторі Youthquake. Десктопний застосунок, що пише структурований конспект лекції в реальному часі: VAD-нарізка аудіо, Whisper і Claude у паралельних потоках, інсталятори під Windows, macOS і Linux через CI.",tg:["Founder","Python","C++","Whisper","Claude"],u:"https://github.com/Yozik-ux/OmniScribe"},
- {n:"Dispatch Console",img:"dispatch",p:"Робоча платформа логістичної компанії: агрегація тендерів, перевірка перевізників через Lardi-Trans і держреєстри, прийом заявок із Gmail, AI-помічники для диспетчерів.",tg:["Python","Gmail API","Lardi API","LLM"],u:"https://dispatch-console.onrender.com/"},
- {n:"AI Lead Enrichment",img:"leadgen",p:"n8n-пайплайн: бере сайти з Google Sheets, скрейпить, аналізує через LLM і повертає в таблицю бізнес-модель, ринок і персональний outreach-рядок.",tg:["n8n","LLM","Google Sheets"],u:"https://github.com/Yozik-ux/auto-lead-generation_n8n-workflow"},
- {n:"Threads Autoposting",img:"threads",p:"Автопостинг у Threads: LangChain-агент пише пости без повторів, публікація через Threads API, журнал у таблиці й автооновлення токена кожні 30 днів.",tg:["n8n","LangChain","Threads API"],u:"https://github.com/Yozik-ux/n8n-Threads-Autofarm"},
- {n:"BreakGuard",img:"breakguard",p:"Примусові перерви кожні 30 хвилин: повноекранний оверлей, режими Active work і Vibe coding. CLI-демон для Linux і трей-застосунок для Windows.",tg:["Python","PowerShell","Bash"],u:"https://github.com/Yozik-ux/breakguard"},
- {n:"Edit Helper Bot",img:"editbot",p:"Telegram-бот для редакторів: надсилаєш посилання на статтю, він завантажує текст через newspaper і підсвічує граматичні, пунктуаційні та орфографічні помилки (LanguageTool, uk-UA).",tg:["Python","python-telegram-bot","LanguageTool"],u:"https://github.com/Yozik-ux/Edit_web_helper"}
+ {n:"OmniScribe",img:"omniscribe",p:{en:"My startup, with which I take part in Youthquake, Ukraine's national youth business incubator. A desktop app that writes structured lecture notes in real time: VAD audio slicing, Whisper and Claude in parallel threads, installers for Windows, macOS and Linux built in CI.",uk:"Мій стартап, з яким я беру участь у національному бізнес-інкубаторі Youthquake. Десктопний застосунок, що пише структурований конспект лекції в реальному часі: VAD-нарізка аудіо, Whisper і Claude у паралельних потоках, інсталятори під Windows, macOS і Linux через CI."},tg:["Founder","Python","C++","Whisper","Claude"],u:"https://github.com/Yozik-ux/OmniScribe"},
+ {n:"Dispatch Console",img:"dispatch",p:{en:"A production platform for a logistics company: tender aggregation, carrier checks via Lardi-Trans and government registries, request intake from Gmail, AI assistants for dispatchers.",uk:"Робоча платформа логістичної компанії: агрегація тендерів, перевірка перевізників через Lardi-Trans і держреєстри, прийом заявок із Gmail, AI-помічники для диспетчерів."},tg:["Python","Gmail API","Lardi API","LLM"],u:"https://dispatch-console.onrender.com/"},
+ {n:"AI Lead Enrichment",img:"leadgen",p:{en:"An n8n pipeline: takes websites from Google Sheets, scrapes them, analyzes them with an LLM and writes back the business model, market and a personalized outreach line.",uk:"n8n-пайплайн: бере сайти з Google Sheets, скрейпить, аналізує через LLM і повертає в таблицю бізнес-модель, ринок і персональний outreach-рядок."},tg:["n8n","LLM","Google Sheets"],u:"https://github.com/Yozik-ux/auto-lead-generation_n8n-workflow"},
+ {n:"Threads Autoposting",img:"threads",p:{en:"Autoposting to Threads: a LangChain agent writes non-repeating posts, publishing via the Threads API, a log in a spreadsheet and automatic token refresh every 30 days.",uk:"Автопостинг у Threads: LangChain-агент пише пости без повторів, публікація через Threads API, журнал у таблиці й автооновлення токена кожні 30 днів."},tg:["n8n","LangChain","Threads API"],u:"https://github.com/Yozik-ux/n8n-Threads-Autofarm"},
+ {n:"BreakGuard",img:"breakguard",p:{en:"Forced breaks every 30 minutes: a fullscreen overlay with Active work and Vibe coding modes. A CLI daemon for Linux and a tray app for Windows.",uk:"Примусові перерви кожні 30 хвилин: повноекранний оверлей, режими Active work і Vibe coding. CLI-демон для Linux і трей-застосунок для Windows."},tg:["Python","PowerShell","Bash"],u:"https://github.com/Yozik-ux/breakguard"},
+ {n:"Edit Helper Bot",img:"editbot",p:{en:"A Telegram bot for editors: send a link to an article, it downloads the text with newspaper and highlights grammar, punctuation and spelling errors (LanguageTool, Ukrainian).",uk:"Telegram-бот для редакторів: надсилаєш посилання на статтю, він завантажує текст через newspaper і підсвічує граматичні, пунктуаційні та орфографічні помилки (LanguageTool, uk-UA)."},tg:["Python","python-telegram-bot","LanguageTool"],u:"https://github.com/Yozik-ux/Edit_web_helper"}
 ];
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const tags=a=>a.map(x=>`<span class="tag">${esc(x)}</span>`).join("");
-document.getElementById("tl").innerHTML=exp.map(e=>`<div class="it"><div class="c"><div class="d">${e.d}</div><h3>${esc(e.t)}</h3><div class="co">${e.co}</div><ul>${e.li.map(l=>`<li>${esc(l)}</li>`).join("")}</ul><div class="tags">${tags(e.tg)}</div></div></div>`).join("");
-document.getElementById("groups").innerHTML=groups.map(g=>`<div class="grp"><h3>${g.h}</h3><p>${g.p}</p><div class="ic">${g.it.map(([i,n])=>`<div>${i.startsWith("t:")?`<span class="t">${i.slice(2)}</span>`:`<i class="${i}"></i>`}${esc(n)}</div>`).join("")}</div></div>`).join("");
-document.getElementById("pj").innerHTML=projects.map(p=>`<article class="card"><div class="shot"><img src="images/${p.img}.jpg" alt="${esc(p.n)}" data-ph="${esc(p.n)}"></div><div class="b"><h3>${esc(p.n)}</h3><p>${esc(p.p)}</p><div class="tags">${tags(p.tg)}</div><a class="btn ghost" href="${p.u}">ДЕТАЛЬНІШЕ ↗</a></div></article>`).join("");
-
-/* заглушка, поки фото не додані */
-const ph=img=>{const d=document.createElement("div");d.className="ph";d.textContent=img.dataset.ph||"";img.replaceWith(d)};
-document.querySelectorAll("img[data-ph]").forEach(img=>{if(img.complete&&!img.naturalWidth)ph(img);else img.addEventListener("error",()=>ph(img))});
-
-/* заставка */
-window.addEventListener("load",()=>setTimeout(()=>document.getElementById("load").classList.add("out"),500));
-setTimeout(()=>document.getElementById("load").classList.add("out"),2200);
-
-/* тема */
-const root=document.documentElement;
-try{const t=localStorage.getItem("theme");if(t)root.dataset.theme=t}catch(e){}
-document.getElementById("theme").addEventListener("click",()=>{const dark=root.dataset.theme?root.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;root.dataset.theme=dark?"light":"dark";try{localStorage.setItem("theme",root.dataset.theme)}catch(e){}});
-
-/* ролі, що друкуються */
-const roles=["Automation Engineer","Backend Developer","AI Integrations","DevOps Enthusiast"];
-const rEl=document.getElementById("role");let ri=0,ci=roles[0].length,del=true;
-if(!matchMedia("(prefers-reduced-motion: reduce)").matches){setInterval(()=>{const w=roles[ri];if(del){ci--;if(ci<=0){del=false;ri=(ri+1)%roles.length}}else{ci++;if(ci>=roles[ri].length+12)del=true}rEl.textContent=roles[ri].slice(0,Math.max(0,ci))||" "},90)}
-
-/* активний пункт меню */
-const links=[...document.querySelectorAll("nav .links a")];
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"});
-["home","about","exp","projects","contact"].forEach(id=>io.observe(document.getElementById(id)));
-
-
-/* справжні фрагменти коду з GitHub */
+const UI={
+ en:{more:"DETAILS ↗",gh:"Open on GitHub ↗",subj:"Message from your site from ",sent:"Opening your email app. If it didn't open, write to gorkusaartem700@gmail.com",hi:"Hi! I'm Artem's assistant. What are you interested in: experience, projects or how to get in touch?",qs:["Who are you?","Experience","Projects","Stack","Contact"],miss:"Not sure I understood. I can tell you about Artem's experience, projects, stack or contacts.",btn:"UA"},
+ uk:{more:"ДЕТАЛЬНІШЕ ↗",gh:"Відкрити на GitHub ↗",subj:"Повідомлення з сайту від ",sent:"Відкриваю ваш поштовий застосунок. Якщо не відкрився, напишіть на gorkusaartem700@gmail.com",hi:"Привіт! Я помічник Артема. Що вас цікавить: досвід, проєкти чи як зв'язатися?",qs:["Хто ти?","Досвід","Проєкти","Стек","Контакти"],miss:"Не впевнений, що зрозумів. Можу розповісти про досвід, проєкти, стек або контакти Артема.",btn:"EN"}
+};
+const kb=[
+ [["who","hello","hi ","хто","ти","привіт","кто"],{en:"I'm Artem Horkusha's assistant. Artem is an Automation / Backend Engineer from Ternopil: Python, C++, AI integrations, n8n and DevOps. Ask about his experience, projects, stack or how to reach him.",uk:"Я помічник Артема Горкуші. Артем - Automation / Backend Engineer з Тернополя: Python, C++, AI-інтеграції, n8n і DevOps. Запитайте про досвід, проєкти, стек або як зв'язатися."}],
+ [["experience","work","job history","досвід","робот","працю","патмос","patmos"],{en:"Artem currently works as a DevOps & AI Automation Specialist at PP Patmos, a logistics company, building Dispatch Console for dispatchers. Before that he was the back-end developer of the 22NMT platform, and in 2025 he freelanced on Upwork and Freelancehunt: n8n automations, Telegram bots, websites and backends.",uk:"Зараз Артем працює DevOps & AI Automation Specialist у логістичній компанії ПП Патмос: будує Dispatch Console для диспетчерів. До цього був back-end розробником платформи 22NMT, а у 2025 році працював на фрілансі (Upwork, Freelancehunt): n8n-автоматизації, Telegram-боти, сайти й бекенд."}],
+ [["youthquake","startup","founder","incubator","стартап","фаундер","інкубатор"],{en:"Artem is the founder of OmniScribe, with which he takes part in Youthquake, Ukraine's national youth business incubator by Diia.Business and the Ministry of Digital Transformation.",uk:"Артем - фаундер OmniScribe, з яким бере участь у Youthquake, національному бізнес-інкубаторі для молоді від Дія.Бізнес і Мінцифри."}],
+ [["project","portfolio","omniscribe","проєкт","проект","портфол"],{en:"His strongest project is OmniScribe, an app for live lecture notes (Whisper + Claude). There's also Dispatch Console, n8n pipelines for leads and Threads, and BreakGuard. See the Projects section.",uk:"Найсильніший проєкт - OmniScribe, застосунок для живого конспектування лекцій (Whisper + Claude). Ще є Dispatch Console, n8n-пайплайни для лідів і Threads та BreakGuard. Усе в розділі «Проєкти»."}],
+ [["stack","tech","language","python","skill","стек","технолог","мов","навич"],{en:"Main languages: Python and C++. Also JavaScript/TypeScript and SQLite. AI: Claude, OpenAI, Gemini, Whisper, LangChain, n8n. DevOps: Docker, Linux, GitHub Actions, Git.",uk:"Основні мови: Python і C++. Також JavaScript/TypeScript, SQLite. AI: Claude, OpenAI, Gemini, Whisper, LangChain, n8n. DevOps: Docker, Linux, GitHub Actions, Git."}],
+ [["contact","email","mail","reach","контакт","зв'яз","пошт","написа"],{en:"The fastest way: gorkusaartem700@gmail.com. Also LinkedIn (artem-horkusha) and GitHub (Yozik-ux), or use the form in the Contact section.",uk:"Найшвидше: gorkusaartem700@gmail.com. Також LinkedIn (artem-horkusha) і GitHub (Yozik-ux). Або заповніть форму в розділі «Контакти»."}],
+ [["study","education","university","навчан","освіт","зуну","універ"],{en:"Artem studies Computer Engineering at West Ukrainian National University in Ternopil.",uk:"Артем навчається на спеціальності «Комп'ютерна інженерія» в ЗУНУ, Тернопіль."}],
+ [["miltech","drone","defense","defence","дрон","оборон"],{en:"Artem is interested in MilTech: drones, communications and sensors, and wants his engineering skills to work for Ukraine's defense.",uk:"Артем цікавиться MilTech: дронами, зв'язком і сенсорами, і хоче, щоб його інженерні навички працювали на оборону України."}],
+ [["embedded","microcontroller","hardware","c++","мікроконтрол","залізо"],{en:"In embedded Artem is at entry level: he writes C++ (audio capture via PortAudio in OmniScribe) and is learning microcontrollers. It's a direction he wants to grow in.",uk:"В embedded Артем на початковому рівні: пише на C++ (захоплення звуку через PortAudio в OmniScribe) і вивчає мікроконтролери. Це напрям, у якому він хоче рости."}],
+ [["osint","open source","розвідк","відкрит"],{en:"Artem knows his way around OSINT: most of the popular tools and open-source research methods. He uses it at work, for example to check carriers through government registries.",uk:"Артем добре орієнтується в OSINT: знає більшість популярних інструментів і методик пошуку у відкритих джерелах. Застосовує це в роботі, наприклад для перевірки перевізників через державні реєстри."}],
+ [["pentest","security","wi-fi","network","безпек","мереж","пентест"],{en:"He has some hands-on experience with security audits: checking Wi-Fi and local networks for small clients.",uk:"Має невеликий практичний досвід аудитів безпеки: перевіряв Wi-Fi і локальні мережі для невеликих клієнтів."}],
+ [["intern","hire","vacanc","position","стаж","ваканс","найм"],{en:"Artem is open to an internship or a junior position in an engineering team. Write to gorkusaartem700@gmail.com.",uk:"Артем відкритий до стажування або junior-позиції в engineering-команді. Напишіть на gorkusaartem700@gmail.com."}]
+];
 const snippets=[
- {t:"OmniScribe · workers.py",u:"https://github.com/Yozik-ux/OmniScribe",n:"Три незалежні потоки: поки Claude оформлює один фрагмент, Whisper уже розпізнає наступний. Черга з обмеженням не дає пам'яті рости, якщо API гальмує.",c:`def start(self, device: Device) -> None:
+ {t:"OmniScribe · workers.py",u:"https://github.com/Yozik-ux/OmniScribe",n:{en:"Three independent threads: while Claude formats one chunk, Whisper is already transcribing the next. A bounded queue keeps memory from growing if the API slows down.",uk:"Три незалежні потоки: поки Claude оформлює один фрагмент, Whisper уже розпізнає наступний. Черга з обмеженням не дає пам'яті рости, якщо API гальмує."},c:`def start(self, device: Device) -> None:
     self._mic = MicCapture(
         device, on_pcm=self._feeder.push, on_level=self.levelChanged.emit
     )
@@ -469,7 +458,7 @@ def _enqueue(q: "queue.Queue", item) -> None:
         q.task_done()
     except queue.Empty:
         pass`},
- {t:"BreakGuard · breakguard.py",u:"https://github.com/Yozik-ux/breakguard",n:"Серце демона: таймер рахує лише в режимі active, під замком, а перерва запускає окреме повноекранне вікно в іншому процесі.",c:`def tick(self):
+ {t:"BreakGuard · breakguard.py",u:"https://github.com/Yozik-ux/breakguard",n:{en:"The heart of the daemon: the timer only counts in active mode, under a lock, and a break launches a separate fullscreen window in another process.",uk:"Серце демона: таймер рахує лише в режимі active, під замком, а перерва запускає окреме повноекранне вікно в іншому процесі."},c:`def tick(self):
     trigger = False
     with self.lock:
         if self.mode == "active" and not self.on_break:
@@ -485,7 +474,7 @@ def trigger_break(self):
     self.log("break triggered")
     threading.Thread(target=self._run_local_overlay, daemon=True).start()
     threading.Thread(target=self._clear_break_flag, daemon=True).start()`},
- {t:"Edit Helper · article_bot.py",u:"https://github.com/Yozik-ux/Edit_web_helper",n:"Бот завантажує статтю за посиланням, проганяє текст через LanguageTool і віддає до 15 помилок із підсвіченим словом.",c:`article = Article(url)
+ {t:"Edit Helper · article_bot.py",u:"https://github.com/Yozik-ux/Edit_web_helper",n:{en:"The bot downloads an article from a link, runs the text through LanguageTool and returns up to 15 errors with the word highlighted.",uk:"Бот завантажує статтю за посиланням, проганяє текст через LanguageTool і віддає до 15 помилок із підсвіченим словом."},c:`article = Article(url)
 article.download()
 article.parse()
 
@@ -503,37 +492,66 @@ for match in matches[:15]:
     error_word = html.escape(match.sentence[match.offsetInContext : match.offsetInContext + match.errorLength])
     highlighted_sentence = sentence.replace(error_word, f"<b>{error_word}</b>", 1)`}
 ];
+
+let lang="en";
+try{const l=localStorage.getItem("lang");if(l==="uk"||l==="en")lang=l}catch(e){}
+const L=x=>x&&typeof x==="object"&&!Array.isArray(x)?x[lang]:x;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const tags=a=>L(a).map(x=>`<span class="tag">${esc(x)}</span>`).join("");
 const hl=src=>esc(src).replace(/(#[^\n]*)|(&quot;[^&\n]*?&quot;|f&quot;[^\n]*?&quot;)|\b(def|class|return|if|for|in|not|and|try|except|pass|with|await|async|import|from|None|True|False|self)\b/g,(m,c,s,k)=>c?`<span class="c">${c}</span>`:s?`<span class="s">${s}</span>`:`<span class="k">${k}</span>`);
+const ph=img=>{const d=document.createElement("div");d.className="ph";d.textContent=img.dataset.ph||"";img.replaceWith(d)};
 const ctabs=document.getElementById("ctabs"),cpre=document.getElementById("cpre"),cnote=document.getElementById("cnote");
-const showCode=i=>{cpre.innerHTML=hl(snippets[i].c);cnote.textContent=snippets[i].n;[...ctabs.querySelectorAll("button")].forEach((b,j)=>b.classList.toggle("on",j===i));ctabs.querySelector("a").href=snippets[i].u};
-ctabs.innerHTML=snippets.map((s,i)=>`<button type="button" data-i="${i}">${esc(s.t)}</button>`).join("")+`<a href="#">Відкрити на GitHub ↗</a>`;
+let codeI=0;
+const showCode=i=>{codeI=i;cpre.innerHTML=hl(snippets[i].c);cnote.textContent=L(snippets[i].n);[...ctabs.querySelectorAll("button")].forEach((b,j)=>b.classList.toggle("on",j===i));ctabs.querySelector("a").href=snippets[i].u};
 ctabs.addEventListener("click",e=>{const b=e.target.closest("button");if(b)showCode(+b.dataset.i)});
-showCode(0);
-
-/* форма */
-document.getElementById("form").addEventListener("submit",e=>{e.preventDefault();const n=document.getElementById("fn").value.trim(),m=document.getElementById("fm").value.trim(),f=document.getElementById("fe").value.trim();const href=`mailto:gorkusaartem700@gmail.com?subject=${encodeURIComponent("Повідомлення з сайту від "+n)}&body=${encodeURIComponent(m+"\n\n"+n+" ("+f+")")}`;location.href=href;document.getElementById("fmsg").textContent="Відкриваю ваш поштовий застосунок. Якщо не відкрився, напишіть на gorkusaartem700@gmail.com"});
-
-/* чат-помічник: відповіді за ключовими словами */
-const kb=[
- [["хто","ти","привіт","кто"],"Я помічник Артема Горкуші. Артем - Automation / Backend Engineer з Тернополя: Python, AI-інтеграції, n8n і DevOps. Запитайте про досвід, проєкти, стек або як зв'язатися."],
- [["досвід","робот","працю","патмос"],"Зараз Артем працює DevOps & AI Automation Specialist у логістичній компанії ПП Патмос: будує Dispatch Console для диспетчерів. До цього був back-end розробником платформи 22NMT, а у 2025 році працював на фрілансі (Upwork, Freelancehunt): n8n-автоматизації, Telegram-боти, сайти й бекенд."],
- [["проєкт","проект","портфол","omniscribe"],"Найсильніший проєкт - OmniScribe, застосунок для живого конспектування лекцій (Whisper + Claude). Ще є Dispatch Console, n8n-пайплайни для лідів і Threads та BreakGuard. Усе в розділі «Проєкти»."],
- [["стек","технолог","мов","python","навич"],"Основні мови: Python і C++. Також JavaScript/TypeScript, SQLite. AI: Claude, OpenAI, Gemini, Whisper, LangChain, n8n. DevOps: Docker, Linux, GitHub Actions, Git."],
- [["контакт","зв'яз","пошт","email","телеграм","написа"],"Найшвидше: gorkusaartem700@gmail.com. Також LinkedIn (artem-horkusha) і GitHub (Yozik-ux). Або заповніть форму в розділі «Контакти»."],
- [["навчан","освіт","унівeр","зуну","універ"],"Артем навчається на факультеті комп'ютерних інформаційних технологій ЗУНУ в Тернополі."],
- [["embedded","мікроконтрол","залізо","c++"],"В embedded Артем на початковому рівні: пише на C++ (захоплення звуку через PortAudio в OmniScribe) і вивчає мікроконтролери. Це напрям, у якому він хоче рости."],
- [["youthquake","стартап","фаундер","founder","інкубатор"],"Артем - фаундер OmniScribe, з яким бере участь у Youthquake, національному бізнес-інкубаторі для молоді від Дія.Бізнес і Мінцифри."],
- [["miltech","дрон","оборон"],"Артем цікавиться MilTech: дронами, зв'язком і сенсорами, і хоче, щоб його інженерні навички працювали на оборону України."],
- [["osint","розвідк","відкрит"],"Артем добре орієнтується в OSINT: знає більшість популярних інструментів і методик пошуку у відкритих джерелах. Застосовує це в роботі, наприклад для перевірки перевізників через державні реєстри."],
- [["пентест","безпек","security","wi-fi","мереж"],"Має невеликий практичний досвід аудитів безпеки: перевіряв Wi-Fi і локальні мережі для невеликих клієнтів."],
- [["стаж","ваканс","найм","job","робот у"],"Артем відкритий до стажування або junior-позиції в engineering-команді. Напишіть на gorkusaartem700@gmail.com."]
-];
 const msgs=document.getElementById("msgs");
 const add=(t,me)=>{const d=document.createElement("div");d.className="m"+(me?" me":"");d.textContent=t;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight};
-const answer=q=>{const s=q.toLowerCase();const hit=kb.find(([k])=>k.some(w=>s.includes(w)));return hit?hit[1]:"Не впевнений, що зрозумів. Можу розповісти про досвід, проєкти, стек або контакти Артема."};
+
+const render=()=>{
+ const u=UI[lang];
+ document.documentElement.lang=lang;
+ document.querySelectorAll("[data-uk]").forEach(el=>{if(el.dataset.en===undefined)el.dataset.en=el.innerHTML;el.innerHTML=lang==="uk"?el.dataset.uk:el.dataset.en});
+ document.querySelectorAll("[data-uk-ph]").forEach(el=>{if(el.dataset.enPh===undefined)el.dataset.enPh=el.placeholder;el.placeholder=lang==="uk"?el.dataset.ukPh:el.dataset.enPh});
+ document.getElementById("lang").textContent=u.btn;
+ document.getElementById("tl").innerHTML=exp.map(e=>`<div class="it"><div class="c"><div class="d">${esc(L(e.d))}</div><h3>${esc(e.t)}</h3><div class="co">${esc(L(e.co))}</div><ul>${L(e.li).map(l=>`<li>${esc(l)}</li>`).join("")}</ul><div class="tags">${tags(e.tg)}</div></div></div>`).join("");
+ document.getElementById("groups").innerHTML=groups.map(g=>`<div class="grp"><h3>${esc(L(g.h))}</h3><p>${esc(L(g.p))}</p><div class="ic">${g.it.map(([i,n])=>`<div>${i.startsWith("t:")?`<span class="t">${i.slice(2)}</span>`:`<i class="${i}"></i>`}${esc(n)}</div>`).join("")}</div></div>`).join("");
+ document.getElementById("pj").innerHTML=projects.map(p=>`<article class="card"><div class="shot"><img src="images/${p.img}.jpg" alt="${esc(p.n)}" data-ph="${esc(p.n)}"></div><div class="b"><h3>${esc(p.n)}</h3><p>${esc(L(p.p))}</p><div class="tags">${tags(p.tg)}</div><a class="btn ghost" href="${p.u}">${u.more}</a></div></article>`).join("");
+ document.querySelectorAll("#pj img[data-ph]").forEach(img=>img.addEventListener("error",()=>ph(img)));
+ ctabs.innerHTML=snippets.map((s,i)=>`<button type="button" data-i="${i}">${esc(s.t)}</button>`).join("")+`<a href="#">${u.gh}</a>`;
+ showCode(codeI);
+ document.getElementById("qs").innerHTML=u.qs.map(q=>`<button type="button">${esc(q)}</button>`).join("");
+ msgs.innerHTML="";add(u.hi);
+};
+render();
+document.getElementById("lang").addEventListener("click",()=>{lang=lang==="en"?"uk":"en";try{localStorage.setItem("lang",lang)}catch(e){}render()});
+
+document.querySelectorAll("img[data-ph]").forEach(img=>{if(img.complete&&!img.naturalWidth)ph(img);else img.addEventListener("error",()=>ph(img))});
+
+/* loader */
+window.addEventListener("load",()=>setTimeout(()=>document.getElementById("load").classList.add("out"),500));
+setTimeout(()=>document.getElementById("load").classList.add("out"),2200);
+
+/* theme */
+const root=document.documentElement;
+try{const t=localStorage.getItem("theme");if(t)root.dataset.theme=t}catch(e){}
+document.getElementById("theme").addEventListener("click",()=>{const dark=root.dataset.theme?root.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;root.dataset.theme=dark?"light":"dark";try{localStorage.setItem("theme",root.dataset.theme)}catch(e){}});
+
+/* typed roles */
+const roles=["Automation Engineer","Backend Developer","AI Integrations","DevOps Enthusiast"];
+const rEl=document.getElementById("role");let ri=0,ci=roles[0].length,del=true;
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches){setInterval(()=>{if(del){ci--;if(ci<=0){del=false;ri=(ri+1)%roles.length}}else{ci++;if(ci>=roles[ri].length+12)del=true}rEl.textContent=roles[ri].slice(0,Math.max(0,ci))||" "},90)}
+
+/* active nav item */
+const links=[...document.querySelectorAll("nav .links a")];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"});
+["home","about","exp","projects","contact"].forEach(id=>io.observe(document.getElementById(id)));
+
+/* contact form */
+document.getElementById("form").addEventListener("submit",e=>{e.preventDefault();const n=document.getElementById("fn").value.trim(),m=document.getElementById("fm").value.trim(),f=document.getElementById("fe").value.trim();location.href=`mailto:gorkusaartem700@gmail.com?subject=${encodeURIComponent(UI[lang].subj+n)}&body=${encodeURIComponent(m+"\n\n"+n+" ("+f+")")}`;document.getElementById("fmsg").textContent=UI[lang].sent});
+
+/* chat assistant: keyword answers */
+const answer=q=>{const s=q.toLowerCase();const hit=kb.find(([k])=>k.some(w=>s.includes(w)));return hit?hit[1][lang]:UI[lang].miss};
 const ask=q=>{add(q,true);setTimeout(()=>add(answer(q)),450)};
-add("Привіт! Я помічник Артема. Що вас цікавить: досвід, проєкти чи як зв'язатися?");
-document.getElementById("qs").innerHTML=["Хто ти?","Досвід","Проєкти","Стек","Контакти"].map(q=>`<button type="button">${q}</button>`).join("");
 document.getElementById("qs").addEventListener("click",e=>{if(e.target.tagName==="BUTTON")ask(e.target.textContent)});
 document.getElementById("cf").addEventListener("submit",e=>{e.preventDefault();const i=document.getElementById("cin");if(i.value.trim()){ask(i.value.trim());i.value=""}});
 const chat=document.getElementById("chat");
